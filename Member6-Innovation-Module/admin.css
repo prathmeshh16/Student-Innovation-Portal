@@ -7,7 +7,7 @@
 
 .stats .card {
   text-align: center;
-  border-top: 4px solid #4f46e5;
+  border-top: 4px solid var(--secondary);
 }
 
 .stats h2 { font-size: 32px; }
@@ -28,10 +28,10 @@ table {
 th, td {
   padding: 12px;
   text-align: left;
-  border-bottom: 1px solid #e5e7eb;
+  border-bottom: 1px solid var(--light);
 }
 
-th { background: #eef2ff; }
+th { background: var(--light); color: var(--primary); }
 
 td .btn {
   padding: 6px 10px;
