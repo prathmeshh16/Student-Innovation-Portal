@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Student Innovation Portal</title>
+  <link rel="stylesheet" href="feedback.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <h2>Student Innovation Portal</h2>
+    <nav>
+      <a href="feedback.html">Feedback</a>
+      <a href="admin.html" class="active">Admin</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Admin Dashboard</h1>
+    <p>Review ideas and update their status (demo).</p>
+  </section>
+
+  <main class="container">
+
+    <section class="stats">
+      <div class="card"><h2 id="totalCount">0</h2><p>Total Ideas</p></div>
+      <div class="card"><h2 id="pendingCount">0</h2><p>Pending</p></div>
+      <div class="card"><h2 id="approvedCount">0</h2><p>Approved</p></div>
+      <div class="card"><h2 id="rejectedCount">0</h2><p>Rejected</p></div>
+      <div class="card"><h2 id="reviewCount">0</h2><p>Reviews</p></div>
+      <div class="card"><h2 id="ratingAverage">0.0</h2><p>Average Rating</p></div>
+    </section>
+
+    <section class="card">
+      <h3>Add an Idea</h3>
+      <form id="ideaForm">
+        <label for="title">Project Title</label>
+        <input type="text" id="title" placeholder="Type the project title" required>
+
+        <label for="student">Student Name</label>
+        <input type="text" id="student" placeholder="Type the student name" required>
+
+        <label for="category">Category</label>
+        <input type="text" id="category" placeholder="Type the category" required>
+
+        <label for="details">Project Details</label>
+        <textarea id="details" rows="3" placeholder="Explain the idea" required></textarea>
+
+        <p class="message"></p>
+        <button type="submit" class="btn">Add Idea</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h3>Submitted Ideas</h3>
+      <label for="statusFilter">Filter by status</label>
+      <select id="statusFilter">
+        <option>All</option>
+        <option>Pending</option>
+        <option>Approved</option>
+        <option>Rejected</option>
+      </select>
+
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Student</th>
+              <th>Category</th>
+              <th>Details</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="ideaTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>© 2026 Student Innovation Portal</footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>
