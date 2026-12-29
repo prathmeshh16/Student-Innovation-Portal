@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    line-height: 1.6;
+}
+.main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    padding: 25px 30px;
+    border-radius: 12px;
+}
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+header p {
+    color: #DBEAFE;
+    font-size: 15px;
+}
+.designation {
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+form {
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(30, 58, 138, 0.08);
+}
+form h2 {
+    color: #1E3A8A;
+    margin-bottom: 10px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #0F172A;
+}
+input,select,textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: #FFFFFF;
+    color: #0F172A;
+}
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+input:focus,select:focus,textarea:focus {
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px #DBEAFE;
+}
+button {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+button:hover {
+    background-color: #1E3A8A;
+}
+#submitBtn {
+    margin-top: 10px;
+    align-self: flex-start;
+    padding: 12px 28px;
+    margin-left:42%;
+}
+.ideas-section {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(30, 58, 138, 0.08);
+}
+.ideas-section h2 {
+    color: #1E3A8A;
+    margin-bottom: 20px;
+}
+#ideasContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+.idea-card {
+    background-color: #DBEAFE;
+    border-left: 5px solid #2563EB;
+    padding: 20px;
+    border-radius: 9px;
+    overflow-wrap: anywhere;
+}
+.idea-card h3 {
+    color: #1E3A8A;
+    margin-bottom: 12px;
+}
+.idea-card p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+.idea-card button {
+    margin-top: 10px;
+    margin-right: 8px;
+}
+.idea-card button:last-child {
+    background-color: #1E3A8A;
+}
+.idea-card button:last-child:hover {
+    background-color: #2563EB;
+}
+@media (max-width: 600px) {
+    .main {
+        width: 94%;
+        margin: 15px auto;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    form,
+    .ideas-section {
+        padding: 20px;
+    }
+
+    #ideasContainer {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== EDIT DIALOG ===== */
+
+#editDialog {
+    width: 90%;
+    max-width: 550px;
+    max-height: 85vh;
+    margin: auto;
+    padding: 30px;
+    border: none;
+    border-radius: 14px;
+    background-color: #FFFFFF;
+    color: #0F172A;
+    box-shadow: 0 15px 45px rgba(15, 23, 42, 0.25);
+    overflow-y: auto;
+}
+
+/* Center dialog on screen */
+#editDialog[open] {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Background overlay */
+#editDialog::backdrop {
+    background-color: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(3px);
+}
+
+/* Dialog heading */
+#editDialog h2 {
+    color: #1E3A8A;
+    font-size: 23px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+/* Labels */
+#editDialog label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #0F172A;
+}
+
+/* Inputs */
+#editDialog input,
+#editDialog textarea,
+#editDialog select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: inherit;
+    background-color: #FFFFFF;
+}
+
+#editDialog textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+#editDialog input:focus,
+#editDialog textarea:focus,
+#editDialog select:focus {
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px #DBEAFE;
+}
+#editDialog button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-weight: bold;
+    cursor: pointer;
+}
+#editDialog button:hover {
+    background-color: #1E3A8A;
+}
+#editDialog #cancelEditBtn {
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+}
+#editDialog #cancelEditBtn:hover {
+    background-color: #BFDBFE;
+}
+@media (max-width: 600px) {
+    #editDialog {
+        padding: 20px;
+        width: 94%;
+        max-height: 90vh;
+    }
+}

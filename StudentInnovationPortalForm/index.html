@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Innovation Portal</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <main class="main">
+        <header>
+            <div>
+                <h1>STUDENT INNOVATION PORTAL</h1>
+                <p>Share your ideas. Create innovative solutions.</p>
+            </div>
+            <span class="designation">Student</span>
+        </header>
+        <form id="ideaForm">
+            <h2>Submit Your Innovation Idea</h2>
+            <label for="ititle">INNOVATION TITLE</label>
+            <input id="ititle" type="text" placeholder="Enter your idea title" required/>
+            <label for="statement">PROBLEM STATEMENT</label>
+            <textarea placeholder="Describe the problem..." id="statement" required></textarea>
+            <label for="solution">PROPOSED SOLUTION</label>
+            <textarea placeholder="Explain your solution..." id="solution" required></textarea>
+            <label for="category">CATEGORY</label>
+            <select id="category" required>
+                <option value="" disabled selected>Select a category</option>
+                <option value="Technology & Software">Technology & Software</option>
+                <option value="Healthcare & Medicine">Healthcare & Medicine</option>
+                <option value="Education & Learning">Education & Learning</option>
+                <option value="Environment & Sustainability">Environment & Sustainability</option>
+                <option value="Agriculture & Food Technology">Agriculture & Food Technology</option>
+                <option value="Social Innovation">Social Innovation</option>
+                <option value="Other">Other</option>
+            </select>
+            <button type="submit" id="submitBtn">Submit Idea</button>
+        </form>
+        <section class="ideas-section">
+            <h2>Submitted Ideas</h2>
+            <div id="ideasContainer"></div>
+        </section>
+    </main>
+    <dialog id="editDialog">
+        <h2>Edit Innovation Idea</h2>
+        <label for="editTitle">Innovation Title</label>
+        <input type="text" id="editTitle" required>
+        <label for="editProblem">Problem Statement</label>
+        <textarea id="editProblem" required></textarea>
+        <label for="editSolution">Proposed Solution</label>
+        <textarea id="editSolution" required></textarea>
+        <label for="editCategory">Category</label>
+        <select id="editCategory" required>
+            <option value="" disabled>Select a category</option>
+            <option value="Technology & Software">Technology & Software</option>
+            <option value="Healthcare & Medicine">Healthcare & Medicine</option>
+            <option value="Education & Learning">Education & Learning</option>
+            <option value="Environment & Sustainability">Environment & Sustainability</option>
+            <option value="Agriculture & Food Technology">Agriculture & Food Technology</option>
+            <option value="Social Innovation">Social Innovation</option>
+            <option value="Other">Other</option>
+        </select>
+        <button type="button" id="saveEditBtn">Save Changes</button>
+        <button type="button" id="cancelEditBtn">Cancel</button>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+</html>
