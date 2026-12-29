@@ -1,0 +1,239 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    background-color: #F8FAFC;
+    color: #0F172A;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    padding: 25px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.logo span {
+    color: #93C5FD;
+}
+
+.logo p {
+    font-size: 13px;
+    color: #DBEAFE;
+    margin-bottom: 40px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a,
+.sidebar-bottom a {
+    color: #DBEAFE;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active,
+.sidebar-bottom a:hover {
+    background-color: #2563EB;
+    color: #FFFFFF;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 250px;
+    padding: 30px;
+    width: calc(100% - 250px);
+}
+
+/* Header */
+.topbar {
+    margin-bottom: 30px;
+}
+
+.topbar h2 {
+    color: #1E3A8A;
+    margin-bottom: 8px;
+}
+
+.topbar p {
+    color: #64748B;
+}
+
+/* Profile Card */
+.profile-card {
+    background-color: #FFFFFF;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #DBEAFE;
+    box-shadow: 0 4px 15px rgba(30, 58, 138, 0.06);
+    max-width: 1000px;
+}
+
+/* Profile Header */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.profile-avatar {
+    width: 95px;
+    height: 95px;
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.profile-header h1 {
+    color: #1E3A8A;
+    margin-bottom: 7px;
+}
+
+.profile-header p {
+    color: #64748B;
+    margin-bottom: 10px;
+}
+
+.profile-tag {
+    display: inline-block;
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Sections */
+.details-section {
+    margin-top: 30px;
+}
+
+.details-section h2 {
+    color: #1E3A8A;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.detail label {
+    display: block;
+    color: #64748B;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.detail p {
+    color: #0F172A;
+    font-weight: 500;
+}
+
+/* Skills and Interests */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* About Me */
+.about-text {
+    color: #475569;
+    line-height: 1.7;
+}
+
+/* Edit Button */
+.edit-btn {
+    margin-top: 35px;
+    padding: 12px 25px;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-btn:hover {
+    background-color: #1E3A8A;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        position: relative;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .profile-card {
+        padding: 20px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-header {
+        flex-wrap: wrap;
+    }
+}
